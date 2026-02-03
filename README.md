@@ -168,3 +168,9 @@ See for yourself what's under the hood by getting access to a [hosted Strapi pro
 ## License
 
 See the [LICENSE](./LICENSE) file for licensing information.
+
+## Internship Task – Setup
+
+This branch is created for the internship task.
+All changes related to the task will be done in this branch
+and merged into the develop branch via pull request.
